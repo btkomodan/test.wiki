@@ -12,3 +12,9 @@ aaa
 ============
 
 link aaa_
+
+.. _bbb
+foo bar
+
+link bbb_
+
