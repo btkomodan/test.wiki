@@ -51,3 +51,7 @@ link 日本語_
 link structure_
 
 link __
+
+link :ref:`id1_`
+
+link :ref:`日本語_`
