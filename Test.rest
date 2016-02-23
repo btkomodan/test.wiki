@@ -15,10 +15,16 @@ c
 .. _d-test:
 d
 
+.. 日本語
 
 link [a]_
+
 link \[a\]_
+
 link b_
+
 link c_
+
 link d-test_
 
+link 日本語_
