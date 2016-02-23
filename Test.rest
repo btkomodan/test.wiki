@@ -22,6 +22,9 @@ d-test2
 
 .. 日本語:
 
+日本語
+========
+
 .. _structure: 
 structure
 
