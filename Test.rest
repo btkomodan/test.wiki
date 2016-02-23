@@ -15,6 +15,9 @@ c
 .. _d-test:
 d
 
+d-test2
+========
+
 .. 日本語:
 
 .. _structure: 
@@ -33,6 +36,8 @@ link b_
 link c_
 
 link d-test_
+
+link d-test2_
 
 link 日本語_
 
