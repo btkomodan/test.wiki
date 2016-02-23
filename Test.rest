@@ -17,6 +17,11 @@ d
 
 .. 日本語:
 
+.. _structure: 
+
+link `here`__.
+
+__ structure_
 
 link [a]_
 
