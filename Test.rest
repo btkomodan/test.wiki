@@ -32,6 +32,8 @@ link `here`__.
 
 __ 日本語_
 
+link a_
+
 link [a]_
 
 link \[a\]_
