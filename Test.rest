@@ -18,6 +18,7 @@ d
 .. 日本語:
 
 .. _structure: 
+structure
 
 link `here`__.
 
