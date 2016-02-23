@@ -3,18 +3,22 @@ Hello, world!
 
 test
 --------------
-
- * a
- * b
- * c
-
-aaa 
+[a]
 ============
 
-link aaa_
+b
+============
 
-.. _bbb:
-foo bar
+.. _c:
+c
 
-link bbb_
+.. _d-test:
+d
+
+
+link [a]_
+link \[a\]_
+link b_
+link c_
+link d-test_
 
