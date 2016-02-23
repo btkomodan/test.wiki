@@ -13,7 +13,7 @@ aaa
 
 link aaa_
 
-.. _bbb
+.. _bbb:
 foo bar
 
 link bbb_
