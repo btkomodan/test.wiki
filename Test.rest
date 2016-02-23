@@ -35,3 +35,7 @@ link c_
 link d-test_
 
 link 日本語_
+
+link structure_
+
+link __
