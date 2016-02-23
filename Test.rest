@@ -30,7 +30,7 @@ structure
 
 link `here`__.
 
-__ structure_
+__ 日本語_
 
 link [a]_
 
